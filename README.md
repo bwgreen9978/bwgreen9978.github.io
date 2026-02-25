@@ -49,5 +49,19 @@ How To use Push Up Daily Tracker:
    To delete your push-up data, click on settings, then click on Delete all data.
    All push=up data will be deleted and the goal reset to the default value of 5.
 
-   
+   ____________________________________________________________________________________________________________
+
+How To use Push Up Daily Tracker Version 2.0.0
+
+On first launch of the app enter your daily goal when prompted
+
+You can update your daily goal by clicking Settings and enter the number of Push-Ups then click Add
+
+Enter Today's Push-Ups Enter the total for each session (Set) and click Add. You can also use the plus Sign icon in the top right to enter the number of push-ups. Today's entries are summarized on the Today page. Click the trash icon next to the entry to delete.
+
+Calendar The calendar shows which days the goal was achieved.
+
+Stats Displays your current streak in number of days. Total push-ups by day, week, month, year and lifetime are displayed
+
+Delete All Data To delete your push-up data, click on settings, then click on Delete all data. All push=up data will be deleted and the goal reset to 0.
 
